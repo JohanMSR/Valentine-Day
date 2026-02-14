@@ -1,0 +1,5 @@
+services:
+  app:
+    build: .
+    ports:
+      - "6555:6555"

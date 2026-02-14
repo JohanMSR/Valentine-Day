@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>💝 Valentine para Zaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="hearts-container"></div>
+
+  <main class="card">
+    <button id="prev" class="nav-btn" aria-label="Mensaje anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <div class="message-wrapper">
+      <article class="message active" data-index="0">
+        <p class="message-text">Eres la persona más increíble que he conocido. Cada día contigo es un regalo.</p>
+      </article>
+      <article class="message" data-index="1">
+        <p class="message-text">Tu risa ilumina mi mundo. Gracias por estar ahi para mi</p>
+      </article>
+      <article class="message" data-index="2">
+        <p class="message-text">Contigo descubrí que el amor puede ser para siempre y que no hay nada mas hermoso que crecer junto a ti</p>
+      </article>
+      <article class="message" data-index="3">
+        <p class="message-text">Y si hace falta demostrarlo, aqui estoy. Para ser tuyo y hacerte mia</p>
+      </article>
+      <article class="message" data-index="4">
+        <p class="message-text">Feliz San Valentín. Hoy y siempre, contigo mi amor. Atentamente, tu chico Johan 💖</p>
+      </article>
+    </div>
+
+    <button id="next" class="nav-btn" aria-label="Siguiente mensaje">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+  </main>
+
+  <div class="indicators">
+    <span class="indicator active" data-index="0"></span>
+    <span class="indicator" data-index="1"></span>
+    <span class="indicator" data-index="2"></span>
+    <span class="indicator" data-index="3"></span>
+    <span class="indicator" data-index="4"></span>
+  </div>
+
+  <div id="finale-cta" class="finale-cta" aria-hidden="true">
+    <button id="screenshot-btn" class="screenshot-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <path d="M21 15l-5-5L5 21"/>
+      </svg>
+      Tomar captura
+    </button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
